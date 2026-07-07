@@ -6,7 +6,11 @@ A tiny Chrome extension that adds a toggle to hide the warning/error/issue icons
 
 ## Why
 
-n8n shows a red warning triangle (`node-issues`) on nodes that have configuration issues, missing credentials, or execution errors. Sometimes you just want a clean view of your canvas without those distractions (e.g. for demos, screenshots, or walkthroughs). This extension lets you hide/show them with one click.
+n8n shows a red warning triangle (`node-issues`) on nodes that have configuration issues, missing credentials, or execution errors.
+
+![Warning triangle icon on n8n node](warning_node.png)
+
+Sometimes you just want a clean view of your canvas without those distractions (e.g. for demos, screenshots, or walkthroughs). This extension lets you hide/show them with one click.
 
 ## Features
 
