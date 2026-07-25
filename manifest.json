@@ -1,17 +1,16 @@
 {
   "manifest_version": 3,
   "name": "n8n Warning Hider",
-  "version": "1.0",
-  "description": "Toggle to hide node warning/error icons on any n8n.cloud instance.",
+  "version": "1.1",
+  "description": "Toggle to hide node warning/error icons on any n8n instance — n8n.cloud or self-hosted, including subdomains.",
   "permissions": ["storage"],
-  "host_permissions": ["*://*.n8n.cloud/*"],
   "action": {
     "default_popup": "popup.html",
     "default_title": "Toggle n8n Warnings"
   },
   "content_scripts": [
     {
-      "matches": ["*://*.n8n.cloud/*"],
+      "matches": ["http://*/*", "https://*/*"],
       "js": ["content.js"],
       "css": ["styles.css"],
       "run_at": "document_idle"
